@@ -1,5 +1,8 @@
 # 🚦 Smart Roundabout Traffic Management System
-![Final Project Diorama](44749.jpg)
+![Final Project Diorama](IMG_20260609_091318_781.jpg)
+![Final Project Diorama](IMG_20260609_091316_418.jpg)
+![Final Project Diorama](IMG_20260609_091320_587.jpg)
+
 ## 📖 Project Overview
 Traditional traffic light systems operate on fixed timers, which often leads to unnecessary waiting times, increased carbon emissions from idling vehicles, and severe congestion during peak hours. This project presents a **Smart Traffic Management System** specifically designed for a four-way roundabout intersection. 
 By utilizing ultrasonic sensors to monitor real-time traffic conditions, this system dynamically controls the flow of vehicles. The physical diorama serves as a proof-of-concept prototype, demonstrating how automated, sensor-driven logic can optimize traffic throughput and prevent gridlock at busy intersections.
@@ -15,7 +18,7 @@ By utilizing ultrasonic sensors to monitor real-time traffic conditions, this sy
 
 | Microcontroller & Wiring | Custom Traffic Light Modules |
 | :--- | :--- |
-| ![Wiring Details](44748.jpg) | ![Traffic Light](44747.jpg) |
+
 | *Arduino Uno and breadboard processing inputs from the 4-way intersection.* | *Handcrafted traffic light posts embedded with Red, Yellow, and Green LEDs.* |
 
 ---
